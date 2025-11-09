@@ -1,0 +1,244 @@
+# Compiler Design Practicals - Git Ignore File
+
+# ============================================================================
+# Compiled Executables
+# ============================================================================
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# ============================================================================
+# Lex/Flex Generated Files
+# ============================================================================
+lex.yy.c
+lex.yy.h
+*.yy.c
+
+# ============================================================================
+# Yacc/Bison Generated Files
+# ============================================================================
+*.tab.c
+*.tab.h
+y.tab.c
+y.tab.h
+
+# ============================================================================
+# Object Files
+# ============================================================================
+*.o
+*.obj
+*.ko
+*.elf
+
+# ============================================================================
+# Libraries
+# ============================================================================
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# ============================================================================
+# Debug Files
+# ============================================================================
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# ============================================================================
+# Temporary Files
+# ============================================================================
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+*.temp
+*_backup
+
+# ============================================================================
+# Editor/IDE Specific Files
+# ============================================================================
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# Emacs
+\#*\#
+.\#*
+
+# JetBrains IDEs (CLion, IntelliJ)
+.idea/
+*.iml
+*.iws
+cmake-build-*/
+
+# ============================================================================
+# OS Generated Files
+# ============================================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ============================================================================
+# Compiler/Build Specific
+# ============================================================================
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Static analysis
+*.gcno
+*.gcda
+*.gcov
+
+# CMake
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Make
+*.d
+Makefile.bak
+
+# Automake
+.deps/
+.dirstamp
+
+# ============================================================================
+# Test/Output Files
+# ============================================================================
+test_output.txt
+output.txt
+result.txt
+*.log
+
+# ============================================================================
+# Backup Files
+# ============================================================================
+*.orig
+*.rej
+
+# ============================================================================
+# Archives
+# ============================================================================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# ============================================================================
+# Project Specific
+# ============================================================================
+
+# Keep only source files, ignore generated/compiled files
+# Lex programs - keep only .l files
+# Yacc programs - keep only .l and .y files
+# RDP - keep only .c source
+
+# Ignore intermediate files in all directories
+**/lex.yy.c
+**/*.tab.c
+**/*.tab.h
+
+# ============================================================================
+# Documentation (Optional - Uncomment to ignore)
+# ============================================================================
+# *.pdf
+# *.doc
+# *.docx
+
+# ============================================================================
+# Notes and Personal Files
+# ============================================================================
+notes.txt
+TODO.txt
+personal/
+
+# ============================================================================
+# OneDrive Specific (if applicable)
+# ============================================================================
+*.tmp
+~$*
+
+# ============================================================================
+# END OF .gitignore
+# ============================================================================
